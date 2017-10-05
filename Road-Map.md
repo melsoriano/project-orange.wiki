@@ -3,11 +3,13 @@ ROAD MAP TO BUILDING “THE FEELS”
 Seolhee ♦ Jeff ♦ Brandon ♦ Mellanie
 
 MVP SUMMARY
+
 The Feels is a mental wellness mobile app that help users track their mental and emotional processes. Users are encouraged daily to share their thoughts and feelings by simply speaking into the app. The app will then analyze the recording and output a visual representation of their emotional insight, allowing users to learn and discover more about themselves.
 
 “The Feels” - temporary name.
 
 DELEGATION OF TASKS
+
 Seolhee, Frontend Developer
 Wireframe Landing Page & Mobile App
 D3 Data Visualization
@@ -32,9 +34,8 @@ React, landing page
 DevOps
 Assist with D3 as needed
 
-EVERYONE
-
 TECH
+
 React Native for Mobile App
 React for Landing Page
 Sass or Bulma ?
@@ -61,7 +62,9 @@ User Story:
 User finds the app, creates an account, speaks into the app then user is presented with a data visualization of their mental health. Overtime, users will be able to track any mental health dips to help them get a better understanding of what triggers are. The opposite can also be true, users have the ability to track what brings out the best in them to better assist them in achieving their goals. Users will also have the ability to message their doctor, family members, or friends through SNS. Users will have easy access to helpful hotlines and physicians in their area.
 
 Hard Requirements:
-Mobile App
+
+Mobile App:
+
 Login Page
 D3 Data Visualization
 SNS Capability
@@ -69,7 +72,8 @@ Hotline Listing
 Listing of Physicians in the area
 RDBS to store users data
 
-Landing Page
+Landing Page:
+
 Summary of our app
 App features
 Team profile
