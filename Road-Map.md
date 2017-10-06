@@ -79,16 +79,21 @@ User Story:
 
 Create Account:
 Email, OAuth
+
 Data:
 Audio, Text
+
 Report:
-	Mental Health
+Mental Health
+
 Profile:
-	User Information
+User Information
+
 Track:
-	Emotions, Keywords
+Emotions, Keywords
+
 Share Report:
-	To Medical Professional
+To Medical Professional
 
 Hard Requirements:
 
