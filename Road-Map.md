@@ -11,23 +11,27 @@ The Feels is a mental wellness mobile app that help users track their mental and
 DELEGATION OF TASKS
 
 Seolhee, Frontend Developer
+
 Wireframe Landing Page & Mobile App
 D3 Data Visualization
 CSS, Fonts, Color Scheme
 
 Jeff, Fullstack Developer
+
 React Native, mobile app
 Amazon SNS
 Create Fake Data
 Assist w/ Backend As Needed
 
 Brandon, Backend Developer
+
 Database & Server
 Natural Language/Tone Analyzer
 oAuth
 DevOps
 
 Mellanie, Fullstack Developer
+
 Database & Server
 Speech to Text Analyzer
 React, landing page
@@ -39,10 +43,6 @@ TECH
 React Native for Mobile App
 React for Landing Page
 Sass or Bulma ?
-AWS
-SNS
-DevOps ?
-RDS ?
 Node.js
 Express
 D3.js
@@ -51,8 +51,6 @@ SNS
 Watson API
 Speech to text
 Natural Language Understanding
-Tone Analyzer
-
 
 TIMELINE:
 
@@ -77,22 +75,42 @@ Title: Mental Wellness Tracker
 Objective: Collect users mental health data
 
 User Story:
-User finds the app, creates an account, speaks into the app then user is presented with a data visualization of their mental health. Overtime, users will be able to track any mental health dips to help them get a better understanding of what triggers are. The opposite can also be true, users have the ability to track what brings out the best in them to better assist them in achieving their goals. Users will also have the ability to message their doctor, family members, or friends through SNS. Users will have easy access to helpful hotlines and physicians in their area.
+	User finds the app, creates an account, speaks into the app then user is presented with a data visualization of their mental health. Overtime, users will be able to track any mental health dips to help them get a better understanding of what triggers are. The opposite can also be true, users have the ability to track what brings out the best in them to better assist them in achieving their goals. Users will also have the ability to message their doctor, family members, or friends through SNS. Users will have easy access to helpful hotlines and physicians in their area.
+
+Create Account:
+Email, OAuth
+Data:
+Audio, Text
+Report:
+	Mental Health
+Profile:
+	User Information
+Track:
+	Emotions, Keywords
+Share Report:
+	To Medical Professional
 
 Hard Requirements:
 
-Mobile App:
+Mobile App
 
-Login Page
-D3 Data Visualization
-SNS Capability
-Hotline Listing
-Listing of Physicians in the area
-RDBS to store users data
+Login
+DataViz
+Record Audio
+Text Input
+Speech
+Export User Emotion Report
+Email User Emotion Report
+Natural Language Processor
+Speech to Text
+Database
+User Emotion Report
+User Inputs
+User Profile
 
-Landing Page:
+Landing Page
 
 Summary of our app
 App features
 Team profile
-Public test account to show what the app would like with fake data
+Public test account to show what the app would like like with fake data
