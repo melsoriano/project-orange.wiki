@@ -1,5 +1,3 @@
-## TECH
-
 - React Native for Mobile App
 - React for Landing Page
 - Sass or Bulma ?
