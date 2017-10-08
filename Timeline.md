@@ -1,5 +1,3 @@
-## TIMELINE:
-
 ### Week 1:
 
 #### Seolhee
