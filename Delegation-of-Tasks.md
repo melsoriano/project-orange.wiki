@@ -1,5 +1,3 @@
-## DELEGATION OF TASKS
-
 ### Seolhee, Frontend Developer
 
 - Wireframe Landing Page & Mobile App
