@@ -1,5 +1,3 @@
-## BUSINESS REQUIREMENTS/SPEC
-
 ### Title: Mental Wellness Tracker
 ### Objective: Collect users mental health data
 
