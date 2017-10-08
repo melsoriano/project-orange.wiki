@@ -30,14 +30,12 @@ To Medical Professional
 - DataViz
 - Record Audio
 - Text Input
-- Speech
 - Export User Emotion Report
 - Email User Emotion Report
 - Natural Language Processor
 - Speech to Text
 - Database
 - User Emotion Report
-- User Inputs
 - User Profile
 
 #### Landing Page
