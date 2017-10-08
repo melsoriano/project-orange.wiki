@@ -1,13 +1,13 @@
 ## Week 1:
 
-#### Seolhee
+### Seolhee
 Wireframe mobile app & landing page
 
-#### Jeff
+### Jeff
 Start building React Native
 
-#### Brandon
+### Brandon
 Setup Database & Server for assigned Watson API
 
-#### Mellanie
+### Mellanie
 Setup Database & Server for assigned Watson API
