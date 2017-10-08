@@ -1,6 +1,6 @@
 ![](http://i65.tinypic.com/15i2pmq.png)
 
-## Recording Input Flow:
+## Recording Flow:
 1. User records voice
 2. Recording sent to Server
 3. Server sends recorded input to Watson's Speech to Text API
