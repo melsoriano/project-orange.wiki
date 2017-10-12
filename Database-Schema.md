@@ -1,1 +1,1 @@
-![database schema](http://i64.tinypic.com/a2bw3l.png)
+![](http://i64.tinypic.com/15x5n5u.png)
